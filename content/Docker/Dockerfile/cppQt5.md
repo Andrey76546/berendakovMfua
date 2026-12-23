@@ -24,7 +24,7 @@ qt-docker-app/
 
 В **WSL/Ubuntu** создать одной bash-командой всю структуру для нового приложения:
 ```shell
-mkdir -p qt-docker-app && touch qt-docker-app/Dockerfile qt-docker-app/main.cpp qt-docker-app/CMakeLists.txt qt-docker-app/run.sh && cd qt-docker-app
+cd .. && mkdir -p qt-docker-app && touch qt-docker-app/Dockerfile qt-docker-app/main.cpp qt-docker-app/CMakeLists.txt qt-docker-app/run.sh && cd qt-docker-app
 ```
 
 ### 2. Содержимое файла `Dockerfile`
@@ -121,12 +121,6 @@ chmod +x run.sh
 ```shell
 ./run.sh
 ```
-
-Создание и запуск контейнера для **macOS** (как в обычном Linux?)
-```shell
-
-```
-
 После успешного запуска вы увидите окно приложения. Если окно не появляется, проверьте логи:
 ```shell
 docker logs qt-docker-app

@@ -10,7 +10,6 @@
 ```shell
 mkdir -p hello-world && touch hello-world/Dockerfile && cd hello-world
 ```
-
 Содержимое файла `Dockerfile`
 ```dockerfile
 # Используем минимальный базовый образ Alpine Linux
@@ -29,7 +28,7 @@ docker build -t hello-world .
 ```shell
 docker run --rm hello-world
 ```
-
+Скриншот для образца
 ![Скриншот из командной строки](/content/img/docker_hello_world.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
